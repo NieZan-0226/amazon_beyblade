@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:51:15.669162+00:00",
+  "updated_at": "2026-11-30T23:07:19.811804+00:00",
   "source": "Amazon JP",
   "count": 24,
   "products": [
@@ -15,14 +15,14 @@
       "status": "normal"
     },
     {
-      "key": "B0GS4M7T5B",
-      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-49 入门 Dorant Strike 4-50FF",
-      "url": "https://www.amazon.co.jp/dp/B0GS4M7T5B?language=zh",
+      "key": "B0DGFZND26",
+      "title": "BEYBLADE X 贝blade X UX-08 启动器 银狼 3-80FB",
+      "url": "https://www.amazon.co.jp/dp/B0DGFZND26?language=zh",
       "price": null,
       "in_stock": false,
-      "image": "https://m.media-amazon.com/images/I/61Xqy93GdAL._AC_UL320_.jpg",
+      "image": "https://m.media-amazon.com/images/I/61ms17dm4vL._AC_UL320_.jpg",
       "first_seen": "2026-06-30T08:49:50.529838+00:00",
-      "id": "B0GS4M7T5B",
+      "id": "B0DGFZND26",
       "status": "normal"
     },
     {
@@ -48,6 +48,17 @@
       "status": "normal"
     },
     {
+      "key": "B0GS4M7T5B",
+      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-49 入门 Dorant Strike 4-50FF",
+      "url": "https://www.amazon.co.jp/dp/B0GS4M7T5B?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61Xqy93GdAL._AC_UL320_.jpg",
+      "first_seen": "2026-06-30T08:49:50.529838+00:00",
+      "id": "B0GS4M7T5B",
+      "status": "normal"
+    },
+    {
       "key": "B0GG8QM8YS",
       "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-48 随机补充装Vol.9",
       "url": "https://www.amazon.co.jp/dp/B0GG8QM8YS?language=zh",
@@ -67,17 +78,6 @@
       "image": "https://m.media-amazon.com/images/I/61khMPSZLZL._AC_UL320_.jpg",
       "first_seen": "2026-06-30T08:49:50.529838+00:00",
       "id": "B0GS4F6977",
-      "status": "normal"
-    },
-    {
-      "key": "B0GMFHY6ZV",
-      "title": "TAKARA TOMYTAKARA TOMY(TAKARA TOMY) CX-15 增压器拉格纳雷吉FE4-55Y",
-      "url": "https://www.amazon.co.jp/dp/B0GMFHY6ZV?language=zh",
-      "price": null,
-      "in_stock": false,
-      "image": "https://m.media-amazon.com/images/I/71HNhQey5TL._AC_UL320_.jpg",
-      "first_seen": "2026-06-30T08:49:50.529838+00:00",
-      "id": "B0GMFHY6ZV",
       "status": "normal"
     },
     {
@@ -103,14 +103,25 @@
       "status": "normal"
     },
     {
-      "key": "B0GMF7QZQB",
-      "title": "TAKARA TOMY CX-16 起动仪表套装C",
-      "url": "https://www.amazon.co.jp/dp/B0GMF7QZQB?language=zh",
+      "key": "B0GG8V3N79",
+      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 爆旋陀螺X CX-12 补充包 凤凰烈焰 Z9-80WW",
+      "url": "https://www.amazon.co.jp/dp/B0GG8V3N79?language=zh",
       "price": null,
       "in_stock": false,
-      "image": "https://m.media-amazon.com/images/I/61poLro7mLL._AC_UL320_.jpg",
-      "first_seen": "2026-06-30T14:16:28.392065+00:00",
-      "id": "B0GMF7QZQB",
+      "image": "https://m.media-amazon.com/images/I/616LLncUykL._AC_UL320_.jpg",
+      "first_seen": "2026-06-30T08:49:50.529838+00:00",
+      "id": "B0GG8V3N79",
+      "status": "normal"
+    },
+    {
+      "key": "B0CZX8ZMGG",
+      "title": "BEYBLADE X ベイブレードX BX-31 ランダムブースターVol.3",
+      "url": "https://www.amazon.co.jp/dp/B0CZX8ZMGG?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61j+1vOw4iL._AC_UL320_.jpg",
+      "first_seen": "2026-06-30T11:49:07.625077+00:00",
+      "id": "B0CZX8ZMGG",
       "status": "normal"
     },
     {
@@ -202,17 +213,6 @@
       "status": "normal"
     },
     {
-      "key": "B0D6ML5D1N",
-      "title": "BEYBLADE X ベイブレードX BX-35 ランダムブースター Vol.4",
-      "url": "https://www.amazon.co.jp/dp/B0D6ML5D1N?language=zh",
-      "price": null,
-      "in_stock": false,
-      "image": "https://m.media-amazon.com/images/I/61rW28sHQPL._AC_UL320_.jpg",
-      "first_seen": "2026-08-23T15:20:12.455343+00:00",
-      "id": "B0D6ML5D1N",
-      "status": "normal"
-    },
-    {
       "key": "B0HJ7CPXJ6",
       "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-56 弦发射器 L 白色×紫色",
       "url": "https://www.amazon.co.jp/dp/B0HJ7CPXJ6?language=zh",
@@ -235,17 +235,6 @@
       "status": "normal"
     },
     {
-      "key": "B0HMGLP55V",
-      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-54 增压器 G-Sperion 0-70LP",
-      "url": "https://www.amazon.co.jp/dp/B0HMGLP55V?language=zh",
-      "price": null,
-      "in_stock": false,
-      "image": "https://m.media-amazon.com/images/I/61-v+-EpzAL._AC_UL320_.jpg",
-      "first_seen": "2026-10-14T15:49:15.136909+00:00",
-      "id": "B0HMGLP55V",
-      "status": "normal"
-    },
-    {
       "key": "B0HMGJCGVN",
       "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X CX-20 定制套装 C",
       "url": "https://www.amazon.co.jp/dp/B0HMGJCGVN?language=zh",
@@ -254,6 +243,17 @@
       "image": "https://m.media-amazon.com/images/I/61551mS5dzL._AC_UL320_.jpg",
       "first_seen": "2026-10-14T15:49:15.136909+00:00",
       "id": "B0HMGJCGVN",
+      "status": "normal"
+    },
+    {
+      "key": "B0HMGLP55V",
+      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-54 增压器 G-Sperion 0-70LP",
+      "url": "https://www.amazon.co.jp/dp/B0HMGLP55V?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61-v+-EpzAL._AC_UL320_.jpg",
+      "first_seen": "2026-10-14T15:49:15.136909+00:00",
+      "id": "B0HMGLP55V",
       "status": "normal"
     },
     {
