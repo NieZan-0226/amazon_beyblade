@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:28:39.541626+00:00",
+  "updated_at": "2026-12-29T11:28:41.759157+00:00",
   "source": "Amazon JP",
   "count": 24,
   "products": [
@@ -7,144 +7,12 @@
       "key": "B0H1B5QDJK",
       "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X CX-18 随机助推器 Brachio Wip 精选",
       "url": "https://www.amazon.co.jp/dp/B0H1B5QDJK?language=zh",
-      "price": 2750.0,
-      "in_stock": true,
+      "price": null,
+      "in_stock": false,
       "image": "https://m.media-amazon.com/images/I/713NbKuawIL._AC_UL320_.jpg",
       "first_seen": "2026-06-30T08:49:50.529838+00:00",
       "id": "B0H1B5QDJK",
-      "status": "restock"
-    },
-    {
-      "key": "B0GG8QM8YS",
-      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-48 随机补充装Vol.9",
-      "url": "https://www.amazon.co.jp/dp/B0GG8QM8YS?language=zh",
-      "price": 3960.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/61D91mQOqYL._AC_UL320_.jpg",
-      "first_seen": "2026-06-30T08:49:50.529838+00:00",
-      "id": "B0GG8QM8YS",
-      "status": "restock"
-    },
-    {
-      "key": "B0GS4F6977",
-      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X UX-19 星光弹珠H",
-      "url": "https://www.amazon.co.jp/dp/B0GS4F6977?language=zh",
-      "price": 7980.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/61khMPSZLZL._AC_UL320_.jpg",
-      "first_seen": "2026-06-30T08:49:50.529838+00:00",
-      "id": "B0GS4F6977",
-      "status": "restock"
-    },
-    {
-      "key": "B0DWSB1VDQ",
-      "title": "BEYBLADE X 霸旋陀螺X BX-42 橡胶定制握柄 蓝色Ver.",
-      "url": "https://www.amazon.co.jp/dp/B0DWSB1VDQ?language=zh",
-      "price": 1320.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/61mZ7W9rbsL._AC_UL320_.jpg",
-      "first_seen": "2026-06-30T11:49:07.625077+00:00",
-      "id": "B0DWSB1VDQ",
-      "status": "restock"
-    },
-    {
-      "key": "B0C533Q31X",
-      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-11 发射器手柄",
-      "url": "https://www.amazon.co.jp/dp/B0C533Q31X?language=zh",
-      "price": 1180.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/41I+55DN8yL._AC_UL320_.jpg",
-      "first_seen": "2026-07-01T00:21:36.335196+00:00",
-      "id": "B0C533Q31X",
-      "status": "restock"
-    },
-    {
-      "key": "B0H4PPV8MR",
-      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X UX-20 入门 GLOLIVELE LF",
-      "url": "https://www.amazon.co.jp/dp/B0H4PPV8MR?language=zh",
-      "price": 4080.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/61UYOrroRUL._AC_UL320_.jpg",
-      "first_seen": "2026-07-01T08:56:03.117374+00:00",
-      "id": "B0H4PPV8MR",
-      "status": "restock"
-    },
-    {
-      "key": "B0H19XNXW2",
-      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X BX-51 弦发射器 黑色×绿色",
-      "url": "https://www.amazon.co.jp/dp/B0H19XNXW2?language=zh",
-      "price": 1580.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/51gwI+uzFUL._AC_UL320_.jpg",
-      "first_seen": "2026-07-07T14:30:49.477833+00:00",
-      "id": "B0H19XNXW2",
-      "status": "restock"
-    },
-    {
-      "key": "B0C52SMHWN",
-      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-09 战斗通行证",
-      "url": "https://www.amazon.co.jp/dp/B0C52SMHWN?language=zh",
-      "price": 4280.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/51BbPk+4XdL._AC_UL320_.jpg",
-      "first_seen": "2026-07-20T07:57:35.372456+00:00",
-      "id": "B0C52SMHWN",
-      "status": "restock"
-    },
-    {
-      "key": "B0CV7D5B6K",
-      "title": "BEYBLADE X ベイブレードX UX-03 增强 巫师之杖 5-70DB",
-      "url": "https://www.amazon.co.jp/dp/B0CV7D5B6K?language=zh",
-      "price": 1946.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/611gwoTOetL._AC_UL320_.jpg",
-      "first_seen": "2026-08-11T15:28:51.707817+00:00",
-      "id": "B0CV7D5B6K",
-      "status": "restock"
-    },
-    {
-      "key": "B0D6ML5D1N",
-      "title": "BEYBLADE X ベイブレードX BX-35 ランダムブースター Vol.4",
-      "url": "https://www.amazon.co.jp/dp/B0D6ML5D1N?language=zh",
-      "price": 2076.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/61rW28sHQPL._AC_UL320_.jpg",
-      "first_seen": "2026-08-23T15:20:12.455343+00:00",
-      "id": "B0D6ML5D1N",
-      "status": "restock"
-    },
-    {
-      "key": "B0HJ75X3PN",
-      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-53 一体机套装",
-      "url": "https://www.amazon.co.jp/dp/B0HJ75X3PN?language=zh",
-      "price": 9500.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/61Zy6WQ+4WL._AC_UL320_.jpg",
-      "first_seen": "2026-09-15T18:53:13.268050+00:00",
-      "id": "B0HJ75X3PN",
-      "status": "restock"
-    },
-    {
-      "key": "B0HR87SKKG",
-      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-55 随机助推器 Vol.12",
-      "url": "https://www.amazon.co.jp/dp/B0HR87SKKG?language=zh",
-      "price": 1980.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/61LMpiwmH8L._AC_UL320_.jpg",
-      "first_seen": "2026-11-13T08:31:26.910438+00:00",
-      "id": "B0HR87SKKG",
-      "status": "restock"
-    },
-    {
-      "key": "B0HR75ZD4M",
-      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺 X UX-22 入门 香草护翼 WW",
-      "url": "https://www.amazon.co.jp/dp/B0HR75ZD4M?language=zh",
-      "price": 3490.0,
-      "in_stock": true,
-      "image": "https://m.media-amazon.com/images/I/61XYai7vsSL._AC_UL320_.jpg",
-      "first_seen": "2026-11-13T08:31:26.910438+00:00",
-      "id": "B0HR75ZD4M",
-      "status": "restock"
+      "status": "normal"
     },
     {
       "key": "B0FCLJ67NK",
@@ -166,6 +34,17 @@
       "image": "https://m.media-amazon.com/images/I/61LOQ-xHnQL._AC_UL320_.jpg",
       "first_seen": "2026-06-30T08:49:50.529838+00:00",
       "id": "B0D6MZB1VF",
+      "status": "normal"
+    },
+    {
+      "key": "B0GG8QM8YS",
+      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-48 随机补充装Vol.9",
+      "url": "https://www.amazon.co.jp/dp/B0GG8QM8YS?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61D91mQOqYL._AC_UL320_.jpg",
+      "first_seen": "2026-06-30T08:49:50.529838+00:00",
+      "id": "B0GG8QM8YS",
       "status": "normal"
     },
     {
@@ -191,6 +70,28 @@
       "status": "normal"
     },
     {
+      "key": "B0DWSB1VDQ",
+      "title": "BEYBLADE X 霸旋陀螺X BX-42 橡胶定制握柄 蓝色Ver.",
+      "url": "https://www.amazon.co.jp/dp/B0DWSB1VDQ?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61mZ7W9rbsL._AC_UL320_.jpg",
+      "first_seen": "2026-06-30T11:49:07.625077+00:00",
+      "id": "B0DWSB1VDQ",
+      "status": "normal"
+    },
+    {
+      "key": "B0H4PM8QCF",
+      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-50 随机推进器 Vol.11",
+      "url": "https://www.amazon.co.jp/dp/B0H4PM8QCF?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61cP5emKf-L._AC_UL320_.jpg",
+      "first_seen": "2026-06-30T11:49:07.625077+00:00",
+      "id": "B0H4PM8QCF",
+      "status": "normal"
+    },
+    {
       "key": "B0GMF7QZQB",
       "title": "TAKARA TOMY CX-16 起动仪表套装C",
       "url": "https://www.amazon.co.jp/dp/B0GMF7QZQB?language=zh",
@@ -202,6 +103,28 @@
       "status": "normal"
     },
     {
+      "key": "B0H4PPV8MR",
+      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X UX-20 入门 GLOLIVELE LF",
+      "url": "https://www.amazon.co.jp/dp/B0H4PPV8MR?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61UYOrroRUL._AC_UL320_.jpg",
+      "first_seen": "2026-07-01T08:56:03.117374+00:00",
+      "id": "B0H4PPV8MR",
+      "status": "normal"
+    },
+    {
+      "key": "B0FNM2MZDB",
+      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-46 战斗入门套装 ∞",
+      "url": "https://www.amazon.co.jp/dp/B0FNM2MZDB?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/617aJK-SJDL._AC_UL320_.jpg",
+      "first_seen": "2026-07-02T05:58:42.993807+00:00",
+      "id": "B0FNM2MZDB",
+      "status": "normal"
+    },
+    {
       "key": "B0C52YJQBC",
       "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X BX-10 极限体育场",
       "url": "https://www.amazon.co.jp/dp/B0C52YJQBC?language=zh",
@@ -210,6 +133,17 @@
       "image": "https://m.media-amazon.com/images/I/516r5DrOFDL._AC_UL320_.jpg",
       "first_seen": "2026-07-06T10:18:13.547149+00:00",
       "id": "B0C52YJQBC",
+      "status": "normal"
+    },
+    {
+      "key": "B0H19XNXW2",
+      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X BX-51 弦发射器 黑色×绿色",
+      "url": "https://www.amazon.co.jp/dp/B0H19XNXW2?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/51gwI+uzFUL._AC_UL320_.jpg",
+      "first_seen": "2026-07-07T14:30:49.477833+00:00",
+      "id": "B0H19XNXW2",
       "status": "normal"
     },
     {
@@ -235,6 +169,28 @@
       "status": "normal"
     },
     {
+      "key": "B0C52SMHWN",
+      "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-09 战斗通行证",
+      "url": "https://www.amazon.co.jp/dp/B0C52SMHWN?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/51BbPk+4XdL._AC_UL320_.jpg",
+      "first_seen": "2026-07-20T07:57:35.372456+00:00",
+      "id": "B0C52SMHWN",
+      "status": "normal"
+    },
+    {
+      "key": "B0CV7D5B6K",
+      "title": "BEYBLADE X ベイブレードX UX-03 增强 巫师之杖 5-70DB",
+      "url": "https://www.amazon.co.jp/dp/B0CV7D5B6K?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/611gwoTOetL._AC_UL320_.jpg",
+      "first_seen": "2026-08-11T15:28:51.707817+00:00",
+      "id": "B0CV7D5B6K",
+      "status": "normal"
+    },
+    {
       "key": "B0HCXR5PWS",
       "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X CX-19 随机助推器 鳄鱼纹选择",
       "url": "https://www.amazon.co.jp/dp/B0HCXR5PWS?language=zh",
@@ -243,6 +199,28 @@
       "image": "https://m.media-amazon.com/images/I/719s+nRbT5L._AC_UL320_.jpg",
       "first_seen": "2026-08-11T16:24:03.096379+00:00",
       "id": "B0HCXR5PWS",
+      "status": "normal"
+    },
+    {
+      "key": "B0D6ML5D1N",
+      "title": "BEYBLADE X ベイブレードX BX-35 ランダムブースター Vol.4",
+      "url": "https://www.amazon.co.jp/dp/B0D6ML5D1N?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61rW28sHQPL._AC_UL320_.jpg",
+      "first_seen": "2026-08-23T15:20:12.455343+00:00",
+      "id": "B0D6ML5D1N",
+      "status": "normal"
+    },
+    {
+      "key": "B0HJ75X3PN",
+      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-53 一体机套装",
+      "url": "https://www.amazon.co.jp/dp/B0HJ75X3PN?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61Zy6WQ+4WL._AC_UL320_.jpg",
+      "first_seen": "2026-09-15T18:53:13.268050+00:00",
+      "id": "B0HJ75X3PN",
       "status": "normal"
     },
     {
@@ -265,6 +243,28 @@
       "image": "https://m.media-amazon.com/images/I/614GF1YCSWL._AC_UL320_.jpg",
       "first_seen": "2026-10-26T21:00:17.078975+00:00",
       "id": "B0HJ783F18",
+      "status": "normal"
+    },
+    {
+      "key": "B0HR87SKKG",
+      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X BX-55 随机助推器 Vol.12",
+      "url": "https://www.amazon.co.jp/dp/B0HR87SKKG?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61LMpiwmH8L._AC_UL320_.jpg",
+      "first_seen": "2026-11-13T08:31:26.910438+00:00",
+      "id": "B0HR87SKKG",
+      "status": "normal"
+    },
+    {
+      "key": "B0HR75ZD4M",
+      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺 X UX-22 入门 香草护翼 WW",
+      "url": "https://www.amazon.co.jp/dp/B0HR75ZD4M?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/61XYai7vsSL._AC_UL320_.jpg",
+      "first_seen": "2026-11-13T08:31:26.910438+00:00",
+      "id": "B0HR75ZD4M",
       "status": "normal"
     }
   ]
