@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:28:41.759157+00:00",
+  "updated_at": "2026-12-29T18:59:41.441328+00:00",
   "source": "Amazon JP",
   "count": 24,
   "products": [
@@ -103,6 +103,17 @@
       "status": "normal"
     },
     {
+      "key": "B0C533Q31X",
+      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-11 发射器手柄",
+      "url": "https://www.amazon.co.jp/dp/B0C533Q31X?language=zh",
+      "price": null,
+      "in_stock": false,
+      "image": "https://m.media-amazon.com/images/I/41I+55DN8yL._AC_UL320_.jpg",
+      "first_seen": "2026-07-01T00:21:36.335196+00:00",
+      "id": "B0C533Q31X",
+      "status": "normal"
+    },
+    {
       "key": "B0H4PPV8MR",
       "title": "TAKARA TOMY(TAKARA TOMY) BEYBLADE X 霸旋陀螺X UX-20 入门 GLOLIVELE LF",
       "url": "https://www.amazon.co.jp/dp/B0H4PPV8MR?language=zh",
@@ -188,17 +199,6 @@
       "image": "https://m.media-amazon.com/images/I/611gwoTOetL._AC_UL320_.jpg",
       "first_seen": "2026-08-11T15:28:51.707817+00:00",
       "id": "B0CV7D5B6K",
-      "status": "normal"
-    },
-    {
-      "key": "B0HCXR5PWS",
-      "title": "タカラトミー(TAKARA TOMY) BEYBLADE X 霸旋陀螺X CX-19 随机助推器 鳄鱼纹选择",
-      "url": "https://www.amazon.co.jp/dp/B0HCXR5PWS?language=zh",
-      "price": null,
-      "in_stock": false,
-      "image": "https://m.media-amazon.com/images/I/719s+nRbT5L._AC_UL320_.jpg",
-      "first_seen": "2026-08-11T16:24:03.096379+00:00",
-      "id": "B0HCXR5PWS",
       "status": "normal"
     },
     {
